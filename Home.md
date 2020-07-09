@@ -1,6 +1,6 @@
 Welcome to the PacBio_AMF_workflow wiki!
 
-# **Project: Arbuscular mycorrhizal fungal (AMF) diversity and community composition under long-term organic and conventional farming affected by reduced summer precipitation.**
+# **Arbuscular mycorrhizal fungal (AMF) diversity and community composition under long-term organic and conventional farming affected by reduced summer precipitation.**
 
 * we examined 48 samples, 24 samples per time point <br>
 * single-molecule real time (SMRT) DNA sequencing was performed, 1.5kb long fragment (part of SSU and LSU, and entire ITS region) was amplified <br>
