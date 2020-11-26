@@ -6,6 +6,6 @@ Welcome to the PacBio_AMF wiki!
 * single-molecule real-time (SMRT) DNA sequencing was used, 1.5kb long fragment (part of SSU and LSU, and entire ITS region) was amplified <br>
 * 4 Sequel SMRT cells were sequenced on PacBio Sequel platform (samples were prepared with SMRTbell™ Template Prep Kit 1.0-SPv3) <br>
 * CCS reads, in total 481165 were generated; 2500 to 19000 reads per sample <br>
-* demultiplexing with Lima (PacBio barcode demultiplexer) <br>
+* demultiplexing with Lima (PacBio barcode demultiplexer, https://github.com/pacificbiosciences/barcoding) <br>
 * as next DADA2, version 1.12.1. in R version 3.6.1 <br>
 * UNITE database (https://unite.ut.ee/), v8.2 used for taxonomic classification
