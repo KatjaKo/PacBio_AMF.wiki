@@ -1,6 +1,6 @@
 Welcome to the PacBio_AMF wiki!
 
-### **AMF communities under simulated short-term drought in a long-term farming experiment with organic and conventional management practices.**
+**AMF communities under simulated short-term drought in a long-term farming experiment with organic and conventional management practices.**
 
 * we examined 48 samples, 24 samples per time point <br>
 * single-molecule real-time (SMRT) DNA sequencing was used, 1.5kb long fragment (part of SSU and LSU, and entire ITS region) was amplified <br>
