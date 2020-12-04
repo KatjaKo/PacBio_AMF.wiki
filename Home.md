@@ -9,3 +9,4 @@ Welcome to the PacBio_AMF wiki!
 * demultiplexing with Lima (PacBio barcode demultiplexer, https://github.com/pacificbiosciences/barcoding) <br>
 * as next DADA2, version 1.12.1. in R version 3.6.1 <br>
 * UNITE database (https://unite.ut.ee/), v8.2 used for taxonomic classification
+* The raw sequencing data (fastq format) is publically available at the EMBL-ENA database (http://www.ebi.ac.uk) under project ID PRJEB38629 
